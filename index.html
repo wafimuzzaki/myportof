@@ -1,0 +1,196 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wafi Muzzaki — Futuristic Portfolio</title>
+  <link rel="icon" href="favicon.ico" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-visual"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Wafi Muzzaki</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="portrait-ring">
+            <img src="profile.jpg" alt="Wafi Muzzaki" class="profile" />
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <p class="greet">Hello, It's Me</p>
+          <h1 class="name neon">Wafi Muzzaki</h1>
+          <p class="role">And I am  <span id="typed" class="typed"></span></p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#about">About Me</a>
+            <a class="btn-ghost" href="#projects">See Projects</a>
+          </div>
+          <div class="socials">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:wafmuzzaki6i@gmail.com" title="Email"><i class="fa fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section panel reveal">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="profile.jpg" alt="Wafi profile" />
+        </div>
+        <div class="about-text">
+          <p><strong>Halo! Saya Wafi Muzzaki.</strong> Saya seorang pelajar SMK jurusan TKJ yang bersemangat dalam dunia teknologi. Sejak awal, saya tertarik mempelajari bagaimana software dan perangkat keras dapat bekerja sama untuk menyelesaikan masalah nyata. Saat ini, fokus utama saya adalah Machine Learning dan Web Development.</p>
+
+          <p>Saya memulai perjalanan belajar saya dari membuat assistant chatbot, website sederhana, bereksperimen dengan proyek robotika sederhana, hingga mempelajari model-model AI dasar. Saya percaya proses praktik langsung (learning by doing) adalah cara terbaik untuk memahami konsep yang kompleks.</p>
+
+          <h3>Motivasi & Tujuan</h3>
+          <ul class="about-list">
+            <li>🎯 <strong>Tujuan jangka pendek:</strong> Memperdalam pemahaman Machine Learning dan membuat proyek nyata.</li>
+            <li>🚀 <strong>Tujuan jangka panjang:</strong> Menjadi Machine Learning Engineer dan lanjut berkarier di luar negeri.</li>
+            <li>💡 <strong>Nilai:</strong> Konsistensi, eksperimen, dan membantu orang lewat teknologi.</li>
+          </ul>
+
+          <h3>Rencana Pembelajaran</h3>
+          <ol>
+            <li>Menguasai dasar-dasar Python dan matematika untuk ML.</li>
+            <li>Mempelajari library ML (TensorFlow/PyTorch) dan praktik di Google Colab.</li>
+            <li>Menggabungkan ML dengan proyek fisik (robotika) untuk aplikasi nyata.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <h2>Keahlian</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-head"><i class="fab fa-python icon-skill"></i><span>Python</span><span class="percent">80%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:0" data-width="80"></div></div>
+          <p class="skill-desc">Pemrograman Python, manipulasi data, dan eksperimen model ML sederhana.</p>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><i class="fab fa-html5 icon-skill"></i><span>HTML & CSS</span><span class="percent">90%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:0" data-width="90"></div></div>
+          <p class="skill-desc">Membangun UI responsif, animasi, dan desain modern.</p>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><i class="fab fa-js icon-skill"></i><span>JavaScript</span><span class="percent">85%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:0" data-width="85"></div></div>
+          <p class="skill-desc">Interaktivitas, DOM manipulation, dan efek frontend.</p>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><i class="fa-solid fa-robot icon-skill"></i><span>Robotika</span><span class="percent">70%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:0" data-width="70"></div></div>
+          <p class="skill-desc">Dasar embedded, sensor, dan kontrol motor.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <h2>Portfolio</h2>
+      <div class="projects-grid">
+        <article class="card" data-id="1" data-img="portfolio1.jpg" data-title="Portofolio Modern Wafi Muzzaki" data-tech="HTML, CSS, JavaScript" data-purpose="Membangun identitas digital profesional." data-desc="Situs pribadi interaktif untuk menampilkan identitas profesional dan karya digital. Didesain responsif.">
+          <div class="card-top"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Portofolio Modern</h3>
+          <p class="card-short">Website pribadi untuk menampilkan identitas profesional dan karya digital.</p>
+          <button class="btn-detail">Lihat Detail</button>
+        </article>
+
+        <article class="card" data-id="2" data-img="portfolio2.jpg" data-title="EduLearn — Platform Belajar Interaktif" data-tech="HTML, CSS, JavaScript" data-purpose="Membuat pembelajaran lebih menyenangkan dan interaktif." data-desc="Platform edukasi dengan kuis interaktif, materi visual, dan tampilan ramah pengguna. Cocok untuk pelajar sekolah.">
+          <div class="card-top"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>EduLearn Interaktif</h3>
+          <p class="card-short">Website pembelajaran dengan kuis interaktif dan materi visual.</p>
+          <button class="btn-detail">Lihat Detail</button>
+        </article>
+
+        <article class="card" data-id="3" data-img="portfolio3.jpg" data-title="SmartVision — Proyek AI Dasar" data-tech="Python, TensorFlow" data-purpose="Memahami pipeline ML dari data hingga model." data-desc="Proyek pembelajaran menggunakan CNN untuk mengenali kategori objek. Fokus pada preprocessing, augmentasi, dan transfer learning.">
+          <div class="card-top"><i class="fa-solid fa-brain"></i></div>
+          <h3>SmartVision (AI)</h3>
+          <p class="card-short">Sistem pengenalan gambar dasar menggunakan model CNN.</p>
+          <button class="btn-detail">Lihat Detail</button>
+        </article>
+
+        <article class="card" data-id="4" data-img="portfolio4.jpg" data-title="SmartBot — Robot Interaktif" data-tech="Arduino, Sensor Ultrasonik, Sensor Suara" data-purpose="Membangun robot yang dapat berinteraksi dengan manusia." data-desc="SmartBot adalah robot interaktif yang mendeteksi kehadiran manusia dan merespons melalui suara dan gerakan. Dirancang untuk mengeksplorasi human-robot interaction dengan hardware low-cost.">
+          <div class="card-top"><i class="fa-solid fa-robot"></i></div>
+          <h3>SmartBot — Robot Interaktif</h3>
+          <p class="card-short">Robot sederhana yang merespons manusia dengan sensor dan suara.</p>
+          <button class="btn-detail">Lihat Detail</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <div class="contact-panel">
+        <form id="contactForm" class="contact-form" onsubmit="return false;">
+          <div class="row">
+            <div class="field"><label for="name">Nama</label><input id="name" type="text" placeholder="Nama Anda" required></div>
+            <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com" required></div>
+          </div>
+          <div class="field"><label for="message">Pesan</label><textarea id="message" rows="5" placeholder="Ceritakan proyekmu..." required></textarea></div>
+          <div class="actions"><button id="sendBtn" class="btn-primary">Kirim Pesan</button></div>
+          <p class="contact-note">Mari bangun sesuatu yang luar biasa bersama! 🚀</p>
+        </form>
+
+        <div class="contact-info">
+          <div class="info-block"><h4>Informasi Kontak</h4><p>Email: <a href="mailto:wafimuzzaki6@gmail.com">wafimuzzaki6@gmail.com</a></p><p>Lokasi: Bandung, Indonesia</p></div>
+          <div class="info-block"><h4>Ketersediaan</h4><p>Buka untuk kolaborasi, freelance, dan magang.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-name neon">Wafi Muzzaki</div>
+      <div class="footer-links"><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Instagram</a></div>
+    </div>
+  </footer>
+
+  <!-- Modal for project details -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="Project image" />
+        <div class="modal-text">
+          <h3 id="modalTitle"></h3>
+          <p class="muted" id="modalTech"></p>
+          <p id="modalDesc"></p>
+          <p id="modalPurpose"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
